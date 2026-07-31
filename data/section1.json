@@ -1,0 +1,164 @@
+[
+  {"level":1, "speakerA":"A note came in today from the landlady.", "chunks":["What","does","it","say"], "answerType":"question",
+   "translation":{"m":"오늘 집주인한테서 쪽지가 왔어.","w":"뭐라고 쓰여 있는데?"},
+   "explanation":"의문사 What(무엇을) + does(조동사) + it(주어) + say(동사원형) 순서의 기본 의문문 어순이다. 조동사 do/does는 항상 주어 앞에 오고, 본동사는 원형 그대로 문장 맨 뒤에 위치한다."},
+
+  {"level":1, "speakerA":"I heard you finished the report early.", "chunks":["I","completed","it","last night"],
+   "translation":{"m":"보고서 일찍 끝냈다며?","w":"어젯밤에 다 끝냈어."},
+   "explanation":"주어(I) + 동사(completed) + 목적어(it) + 시간부사(last night) 순서의 기본 SVO 문형이다. 시간을 나타내는 부사구는 영어에서 보통 문장 맨 끝에 온다."},
+
+  {"level":1, "speakerA":"The professor mentioned an extra reading assignment.", "chunks":["Where","can","I","find it"], "answerType":"question",
+   "translation":{"m":"교수님이 추가 읽기 과제를 언급하셨어.","w":"그거 어디서 찾을 수 있어?"},
+   "explanation":"의문사 Where + 조동사 can + 주어 I + find it(동사구) 순서다. can 같은 조동사 뒤에는 반드시 주어가 오고, 그 뒤에 동사원형이 이어진다.",
+   "decoys":["I can","found it"]},
+
+  {"level":1, "speakerA":"The library changed its weekend hours.", "chunks":["What","time","does","it open"], "answerType":"question",
+   "translation":{"m":"도서관이 주말 운영시간을 바꿨대.","w":"몇 시에 여는데?"},
+   "explanation":"'What time'은 하나의 의문사구로 붙어다니고, 그 뒤에 do/does 의문문의 기본 어순(조동사+주어+동사)이 이어진다."},
+
+  {"level":1, "speakerA":"I can't find my notes from yesterday's class.", "chunks":["I","can lend","you","mine"],
+   "translation":{"m":"어제 수업 필기를 못 찾겠어.","w":"내 거 빌려줄게."},
+   "explanation":"주어(I) + 동사구(can lend) + 간접목적어(you) + 직접목적어(mine) 순서의 4형식(수여동사) 문형이다.",
+   "decoys":["lend can"]},
+
+  {"level":1, "speakerA":"Our group project deadline was extended.", "chunks":["That","gives","us","more time"],
+   "translation":{"m":"우리 조별과제 마감이 연장됐어.","w":"그럼 우리한테 시간이 더 생기는 거네."},
+   "explanation":"주어(That) + 동사(gives) + 간접목적어(us) + 직접목적어(more time) 순서의 4형식 문형이다."},
+
+  {"level":1, "speakerA":"The club meeting got moved again.", "chunks":["When","is","the meeting","now"], "answerType":"question",
+   "translation":{"m":"동아리 모임이 또 옮겨졌어.","w":"이제 언제인데?"},
+   "explanation":"의문사 When + be동사 is + 주어(the meeting) + 부사 now 순서다. be동사 의문문은 be동사가 주어 앞으로 온다."},
+
+  {"level":1, "speakerA":"Someone left this package outside your door.", "chunks":["Who","left","this","package"], "answerType":"question",
+   "translation":{"m":"누가 네 문 앞에 이 소포를 두고 갔어.","w":"누가 이 소포를 두고 갔대?"},
+   "explanation":"의문사 Who가 주어 역할을 하는 경우, 조동사 do 없이 바로 'Who + 동사' 순서로 쓴다. Who는 3인칭 단수로 취급해 과거형 동사(left)가 바로 이어진다."},
+
+  {"level":2, "speakerA":"Many students say online courses are popular, and enrollment keeps rising.", "chunks":["Because","many students","find online courses convenient,","they","continue to enroll","in them"],
+   "translation":{"m":"온라인 강의가 인기라던데, 등록도 계속 늘고 있대.","w":"많은 학생들이 온라인 강의가 편리하다고 느끼기 때문에 계속 등록하는 거야."},
+   "explanation":"'Because + 이유절, 주절' 구조다. 이유를 나타내는 because절이 콤마와 함께 먼저 오고, 그 뒤에 주어(they)와 동사구(continue to enroll)가 이어진다. because절 안의 어순(many students find online courses convenient)도 주어-동사-목적어-보어 순서를 지킨다."},
+
+  {"level":2, "speakerA":"The scientist gave a lecture after her research won an award.", "chunks":["The scientist","whose research won","an international award","gave a lecture","yesterday"],
+   "translation":{"m":"그 과학자는 자신의 연구가 상을 받은 뒤에 강연을 했어.","w":"국제적인 상을 받은 그 과학자가 어제 강연을 했어."},
+   "explanation":"소유격 관계대명사 whose는 선행사(The scientist) 바로 뒤에 붙어 'whose + 명사 + 동사' 형태의 관계절을 만든다. 관계절이 주어를 수식하고 나면 그 뒤에 본동사(gave a lecture)와 시간부사(yesterday)가 온다."},
+
+  {"level":2, "speakerA":"That software company keeps making headlines.", "chunks":["The company","which developed the software","has significantly improved","its security system"],
+   "translation":{"m":"그 소프트웨어 회사가 계속 화제가 되고 있어.","w":"그 소프트웨어를 개발한 회사가 보안 시스템을 크게 개선했어."},
+   "explanation":"관계대명사 which가 이끄는 절이 주어(The company) 바로 뒤에서 수식한 뒤, 본동사(has significantly improved)와 목적어(its security system)가 이어진다. 현재완료(has improved)는 과거에 시작해 현재까지 이어지는 변화를 나타낸다."},
+
+  {"level":2, "speakerA":"That study got a lot of attention this year.", "chunks":["Many researchers","recommended the study","that was published","last year"],
+   "translation":{"m":"그 연구가 올해 큰 주목을 받았어.","w":"많은 연구자들이 작년에 발표된 그 연구를 추천했어."},
+   "explanation":"주격 관계대명사 that이 이끄는 절(that was published last year)이 목적어(the study)를 뒤에서 수식하는 구조다. 관계절은 반드시 수식하는 명사 바로 뒤에 붙는다."},
+
+  {"level":2, "speakerA":"There's a new rule about graduating early.", "chunks":["Students","who want to graduate early","must complete","an extra course","each semester"],
+   "translation":{"m":"조기 졸업에 관한 새 규정이 생겼어.","w":"조기 졸업을 원하는 학생들은 매 학기 추가 과목을 이수해야 해."},
+   "explanation":"주격 관계대명사 who가 이끄는 절이 주어(Students)를 수식한 뒤, 조동사 must와 본동사 complete가 이어진다. must는 뒤에 반드시 동사원형이 온다."},
+
+  {"level":2, "speakerA":"The city council made an announcement today.", "chunks":["The city council","announced","that the new policy","would take effect","next month"],
+   "translation":{"m":"오늘 시의회가 발표를 했어.","w":"시의회는 새 정책이 다음 달부터 시행될 거라고 발표했어."},
+   "explanation":"동사 announced 뒤에 접속사 that이 이끄는 명사절(that the new policy would take effect)이 목적어로 온다. that절 안에서는 다시 주어-조동사-동사 순서가 지켜진다."},
+
+  {"level":2, "speakerA":"She's been working late a lot lately.", "chunks":["Since the deadline is approaching,","she","has been working","on the project","every night"],
+   "translation":{"m":"그 애가 요즘 야근을 많이 하더라.","w":"마감이 다가오고 있어서, 매일 밤 프로젝트 작업을 하고 있대."},
+   "explanation":"'Since + 이유절,' 뒤에 주절이 이어지는 구조다. 현재완료진행형(has been working)은 과거부터 지금까지 계속되는 동작을 강조한다."},
+
+  {"level":2, "speakerA":"The coach gave a speech before the big game.", "chunks":["Although the opposing team is stronger,","we","still have","a good chance","to win"],
+   "translation":{"m":"코치가 큰 경기 전에 연설을 했어.","w":"상대팀이 더 강하지만, 우리에게도 이길 좋은 기회가 있어."},
+   "explanation":"'Although + 양보절,' 뒤에 주절이 오는 구조다. still은 '그럼에도 불구하고'라는 대조의 의미를 강조하기 위해 동사 앞에 위치한다."},
+
+  {"level":3, "speakerA":"Why was the announcement delayed for so long?", "chunks":["The announcement","that officials had promised","for weeks","was postponed"],
+   "translation":{"m":"발표가 왜 그렇게 오래 미뤄진 거야?","w":"몇 주 동안 관계자들이 약속했던 그 발표가 연기됐어."},
+   "explanation":"관계대명사 that이 이끄는 절이 주어(The announcement)를 수식하고, 문장의 본동사(was postponed)는 수식절이 끝난 뒤 맨 뒤에 온다. 주어와 동사 사이에 긴 수식어가 끼어드는 구조에 유의해야 한다."},
+
+  {"level":3, "speakerA":"What's the requirement for the seminar again?", "chunks":["Students","cannot register","for the seminar","unless they have completed","the prerequisite"],
+   "translation":{"m":"세미나 신청 조건이 뭐였지?","w":"선수과목을 이수하지 않으면 학생들은 세미나에 등록할 수 없어."},
+   "explanation":"'unless(~하지 않는 한)'가 이끄는 조건절은 주절 뒤에 위치할 수 있다. unless절 안에서는 현재완료(have completed)를 써서 '이수를 완료한 상태'를 나타낸다."},
+
+  {"level":3, "speakerA":"Some professors still support that old theory.", "chunks":["Despite widespread criticism,","the theory","remains influential","among some researchers"],
+   "translation":{"m":"몇몇 교수님들은 여전히 그 오래된 이론을 지지해.","w":"widespread한 비판에도 불구하고, 그 이론은 일부 연구자들 사이에서 여전히 영향력이 있어."},
+   "explanation":"'Despite + 명사구,' 형태의 양보 전치사구가 문장 앞에 오고, 그 뒤에 주어(the theory)-동사(remains)-보어(influential)-부사구(among some researchers) 순서가 이어진다."},
+
+  {"level":3, "speakerA":"What happened to the club's budget?", "chunks":["By the time","the report was reviewed,","most of the budget","had been spent"],
+   "translation":{"m":"동아리 예산에 무슨 일이 있었던 거야?","w":"보고서가 검토될 즈음에는 예산 대부분이 이미 사용된 상태였어."},
+   "explanation":"'By the time + 절,' 은 '~할 즈음에는'이라는 시간의 기준점을 나타내고, 주절에는 그보다 앞서 일어난 일을 나타내는 과거완료(had been spent)가 쓰인다."},
+
+  {"level":3, "speakerA":"Why did the mayor drop the proposal?", "chunks":["After facing strong opposition,","the mayor","withdrew the proposal","from the public"],
+   "translation":{"m":"시장이 왜 그 제안을 철회한 거야?","w":"강한 반대에 부딪힌 뒤, 시장은 대중 앞에서 제안을 철회했어."},
+   "explanation":"'After + 분사구,' 형태의 시간 부사구가 문장 앞에 오고, 그 뒤에 주어-동사-목적어-부사구 순서의 주절이 이어진다."},
+
+  {"level":3, "speakerA":"Did the experiment go as expected?", "chunks":["Contrary to expectations,","the experiment","did not produce","conclusive results"],
+   "translation":{"m":"실험이 예상대로 됐어?","w":"예상과 달리, 그 실험은 확실한 결과를 내지 못했어."},
+   "explanation":"'Contrary to expectations,'는 문장 전체를 수식하는 부사구로 맨 앞에 온다. 부정문에서는 조동사 did 뒤에 not이 붙고 동사원형(produce)이 이어진다."},
+
+  {"level":3, "speakerA":"Is there any exception to the reference rule?", "chunks":["With the exception","of first-year students,","all applicants","must submit","two references"],
+   "translation":{"m":"추천서 규정에 예외가 있어?","w":"1학년 학생을 제외하고는, 모든 지원자가 추천서 두 장을 제출해야 해."},
+   "explanation":"'With the exception of + 명사,'는 '~을 제외하고'라는 뜻의 전치사구로 문장 앞에 위치한다. 그 뒤 주절에서 must는 항상 동사원형과 함께 쓰인다."},
+
+  {"level":4, "speakerA":"Is technology itself the real problem?", "chunks":["It is not","technology itself","but how people choose","to use it","that matters"],
+   "translation":{"m":"기술 자체가 진짜 문제일까?","w":"중요한 건 기술 자체가 아니라 사람들이 그것을 어떻게 사용하기로 선택하느냐야."},
+   "explanation":"'It is not A but B that matters(중요한 것은 A가 아니라 B다)' 강조구문이다. not A but B 구조가 고정되어 있어 이 순서를 벗어나면 문법이 깨진다. B 자리에는 명사절(how people choose to use it)이 들어간다.",
+   "decoys":["people choose"]},
+
+  {"level":4, "speakerA":"What separates a hypothesis from a theory?", "chunks":["What distinguishes","a hypothesis","from a theory","is the weight","of supporting evidence"],
+   "translation":{"m":"가설과 이론을 구분하는 게 뭐야?","w":"가설과 이론을 구분하는 것은 뒷받침하는 증거의 무게야."},
+   "explanation":"'What distinguishes A from B is C(A와 B를 구분하는 것은 C다)' 형태의 what-강조구문이다. What절 전체가 주어 역할을 하고, be동사(is) 뒤에 진짜 서술하고 싶은 내용(C)이 온다."},
+
+  {"level":4, "speakerA":"Would the event have gone differently?", "chunks":["Had it not been","for the last-minute change,","the event","would have proceeded","as planned"],
+   "translation":{"m":"그 행사가 다르게 진행됐을까?","w":"막판 변경만 없었다면, 행사는 계획대로 진행됐을 거야."},
+   "explanation":"'Had it not been for ~(만약 ~가 없었다면)'는 if를 생략하고 had를 문장 맨 앞으로 도치시킨 가정법 과거완료 구문이다. 주절에는 'would have + 과거분사'가 짝을 이뤄야 한다."},
+
+  {"level":4, "speakerA":"Has demand for the service actually dropped?", "chunks":["Far from slowing down,","demand for the service","has in fact","continued to rise"],
+   "translation":{"m":"그 서비스 수요가 실제로 줄었대?","w":"줄어들기는커녕, 그 서비스에 대한 수요는 사실 계속 늘고 있어."},
+   "explanation":"'Far from -ing(~하기는커녕)'은 강한 대조를 나타내는 분사구문으로 문장 앞에 온다. in fact는 '사실은'이라는 강조 부사로 has와 continued 사이, 즉 조동사 바로 뒤에 위치한다."},
+
+  {"level":4, "speakerA":"Do scholars agree on the policy's impact?", "chunks":["Scholars remain divided","over whether","the policy achieved","its intended effect"],
+   "translation":{"m":"학자들이 그 정책의 효과에 대해 의견이 일치해?","w":"학자들은 그 정책이 의도한 효과를 거뒀는지에 대해 여전히 의견이 갈려."},
+   "explanation":"'divided over whether + 절'은 '~인지 아닌지를 두고 의견이 갈리다'라는 뜻이다. whether절 안에서는 다시 주어-동사-목적어 순서가 지켜진다."},
+
+  {"level":4, "speakerA":"Can we trust these early results yet?", "chunks":["While the data appear promising,","further research","is needed","to confirm the findings"],
+   "translation":{"m":"이 초기 결과를 아직 믿어도 될까?","w":"데이터가 유망해 보이지만, 결과를 확인하려면 추가 연구가 필요해."},
+   "explanation":"'While + 절,'은 여기서 '~이지만'이라는 대조의 뜻으로 쓰였다. 주절은 수동태(is needed)로, 그 뒤에 목적을 나타내는 to부정사구(to confirm the findings)가 이어진다."},
+
+  {"level":4, "speakerA":"Is it safe to credit just one cause?", "chunks":["To assume","that one factor alone","explains the outcome","would be","an oversimplification"],
+   "translation":{"m":"원인 하나만 탓해도 괜찮을까?","w":"한 가지 요인만으로 결과를 설명할 수 있다고 가정하는 것은 지나친 단순화일 거야."},
+   "explanation":"To부정사구(To assume that ~)가 문장 전체의 주어 역할을 한다. that절(that one factor alone explains the outcome)은 assume의 목적어이며, 주절의 동사는 가정을 나타내는 'would be'다."},
+
+  {"level":1, "speakerA":"The bookstore is having a sale this weekend.", "chunks":["Do","you","know","which books","are on sale"], "answerType":"question",
+   "translation":{"m":"이번 주말에 서점에서 세일한대.","w":"어떤 책들이 세일하는지 알아?"},
+   "explanation":"Do you know 뒤에 간접의문문(which books are on sale)이 목적어로 온다. 간접의문문 안에서는 의문사(which books)+동사(are) 순서로, 일반 의문문과 달리 도치되지 않는다."},
+
+  {"level":1, "speakerA":"I think I left my umbrella in the classroom.", "chunks":["You","should go back","and check","right now"],
+   "translation":{"m":"교실에 우산을 두고 온 것 같아.","w":"지금 바로 돌아가서 확인해봐."},
+   "explanation":"주어(You) + 조동사(should) + 동사구(go back and check) + 시간부사(right now) 순서다. should 뒤에는 반드시 동사원형이 온다."},
+
+  {"level":2, "speakerA":"The internship program received a lot of applications this year.", "chunks":["The number of applicants","who applied for the internship","has doubled","since last year"],
+   "translation":{"m":"올해 인턴십 프로그램에 지원자가 정말 많았어.","w":"인턴십에 지원한 지원자 수가 작년보다 두 배로 늘었어."},
+   "explanation":"주격 관계대명사 who가 이끄는 절이 주어(The number of applicants)를 수식한 뒤, 본동사(has doubled)와 시간부사(since last year)가 이어진다."},
+
+  {"level":2, "speakerA":"Why is everyone talking about the new café?", "chunks":["The café","that opened last month","has become extremely popular","among students"],
+   "translation":{"m":"다들 왜 새 카페 얘기를 하는 거야?","w":"지난달에 문을 연 그 카페가 학생들 사이에서 엄청 인기가 많아졌어."},
+   "explanation":"주격 관계대명사 that이 이끄는 절이 주어(The café)를 수식한 뒤, 본동사(has become)와 보어(extremely popular), 부사구(among students)가 이어진다."},
+
+  {"level":2, "speakerA":"The professor seems busy these days.", "chunks":["Since she is preparing for a conference,","she","has been staying late","in her office"],
+   "translation":{"m":"교수님이 요즘 바빠 보이셔.","w":"학회를 준비하고 계셔서, 사무실에 늦게까지 계신대."},
+   "explanation":"'Since + 이유절,' 뒤에 주절이 이어지는 구조다. 현재완료진행형(has been staying)은 과거부터 지금까지 계속되는 상태를 나타낸다."},
+
+  {"level":3, "speakerA":"How did the team manage to finish on time?", "chunks":["Even though the budget was cut in half,","the team","still completed","the project","on schedule"],
+   "translation":{"m":"그 팀은 어떻게 제시간에 끝낸 거야?","w":"예산이 절반으로 줄었는데도, 그 팀은 프로젝트를 예정대로 완료했어."},
+   "explanation":"'Even though + 양보절,' 뒤에 주절이 오는 구조다. still은 '그럼에도 불구하고'라는 뜻을 강조하기 위해 동사 앞에 위치한다."},
+
+  {"level":3, "speakerA":"What's the deal with the new parking policy?", "chunks":["Unless you have a valid permit,","you","cannot park","in the campus lot","after 6 p.m."],
+   "translation":{"m":"새 주차 정책이 뭐길래?","w":"유효한 허가증이 없으면, 오후 6시 이후에는 캠퍼스 주차장에 주차할 수 없어."},
+   "explanation":"'unless(~하지 않는 한)'가 이끄는 조건절이 문장 맨 앞에 콤마와 함께 온 뒤, 주절(you cannot park ~)이 이어진다."},
+
+  {"level":3, "speakerA":"Why did the committee reject the plan?", "chunks":["Given the lack of sufficient funding,","the committee","had no choice","but to reject the plan"],
+   "translation":{"m":"위원회가 왜 그 계획을 거절한 거야?","w":"충분한 자금이 없었기 때문에, 위원회는 그 계획을 거절할 수밖에 없었어."},
+   "explanation":"'Given + 명사구,'는 '~을 고려할 때'라는 뜻의 분사형 전치사구로 문장 앞에 온다. 'have no choice but to + 동사원형'은 '~할 수밖에 없다'는 뜻의 고정 표현이다."},
+
+  {"level":4, "speakerA":"Is the new policy actually working?", "chunks":["Not only has the policy","reduced costs,","but it has also improved","employee satisfaction"],
+   "translation":{"m":"새 정책이 실제로 효과가 있어?","w":"그 정책은 비용을 줄였을 뿐만 아니라, 직원 만족도도 향상시켰어."},
+   "explanation":"'Not only + 조동사 + 주어 ~, but ... also'는 강조를 위해 앞부분이 도치된 구조다. Not only가 문장 맨 앞에 오면 그 뒤의 조동사(has)가 주어(the policy) 앞으로 도치된다."},
+
+  {"level":4, "speakerA":"Should the university simplify the application process?", "chunks":["So complicated is","the current process","that many qualified applicants","give up halfway through"],
+   "translation":{"m":"대학이 지원 절차를 간소화해야 할까?","w":"현재 절차가 너무 복잡해서, 자격을 갖춘 많은 지원자들이 중간에 포기해."},
+   "explanation":"'So + 형용사 + is + 주어 + that절'은 '너무 ~해서 …하다'라는 뜻의 도치구문이다. So complicated가 문장 맨 앞에 오면서 be동사(is)와 주어(the current process)의 순서가 도치된다."}
+]

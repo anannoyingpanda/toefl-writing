@@ -1,0 +1,47 @@
+[
+  {
+    "prof":"Your professor is teaching a class on sociology studies. Write a post responding to the professor's question.\n\nIn your response, you should do the following:\n• Express and support your opinion.\n• Make a contribution to the discussion in your own words.",
+    "profName":"Dr. Meechai",
+    "question":"Over the next few weeks, we are going to look at lots of different materials about the effect of sleep on people's lives. But first, I want to know what you think about this topic. So here's a question for the class discussion: It is better to get up early and start the day's activities because morning time is more productive and increases concentration. Do you agree or disagree with this viewpoint? Why?",
+    "replies":[
+      {"name":"Sophia", "text":"I think it's better to wake up early in the morning because you can relax or work in peace without a stream of interruptions. Being surrounded by silence is only possible in the early morning when the television is off and the roads are empty. This silence in the morning allows early risers to concentrate on the task at hand, and studies have shown that willpower and decision-making ability are also strongest right after waking up, before the day's stress accumulates."},
+      {"name":"Jacob", "text":"I don't think the morning hours are more productive for everyone. Some people are naturally more active and alert during the evening and night because of their internal body clock, which researchers call a chronotype. For them, forcing an early start might result in lower productivity and even health problems like poor sleep quality, which is not beneficial for them or for the quality of their work in the long run."}
+    ]
+  },
+  {
+    "prof":"Your professor is teaching a class on urban planning. Write a post responding to the professor's question.\n\nIn your response, you should do the following:\n• Express and support your opinion.\n• Make a contribution to the discussion in your own words.",
+    "profName":"Prof. Alvarez",
+    "question":"This week we're examining how cities respond to growth. Here's a question to start us off: should cities prioritize expanding public transportation, or should they focus on making roads better for cars and buses? Which approach makes more sense to you, and why?",
+    "replies":[
+      {"name":"Renata", "text":"I think expanding public transportation is more effective because it reduces the total number of vehicles on the road, which helps with both traffic congestion and air pollution at the same time. Cities that have invested heavily in subway and light rail systems, like Seoul or Tokyo, tend to have shorter average commute times even though their populations are enormous. Once a reliable transit network exists, people naturally choose it over driving, which creates a positive cycle for the whole city."},
+      {"name":"Liam", "text":"I'd lean toward improving roads first, especially in cities that are spread out over a large area. Without a dense population living close together, transit systems often run mostly empty for much of the day and don't get enough ridership to justify the enormous construction cost. In suburban or rural regions, most people still need a car to reach work, school, or grocery stores, so better roads and highways may actually serve more residents in the short term."}
+    ]
+  },
+  {
+    "prof":"Your professor is teaching a class on education policy. Write a post responding to the professor's question.\n\nIn your response, you should do the following:\n• Express and support your opinion.\n• Make a contribution to the discussion in your own words.",
+    "profName":"Dr. Owusu",
+    "question":"Many universities are debating whether to require an internship before graduation. What's your view — should this be a requirement for all students, and why or why not?",
+    "replies":[
+      {"name":"Priya", "text":"I think internships should be required because they give students real exposure to a workplace that classroom learning simply can't replicate. Even a short internship teaches soft skills like communication, time management, and how to handle feedback from a supervisor, none of which show up clearly on a transcript. Employers I've talked to consistently say they prefer graduates who already understand office culture, and a mandatory internship would guarantee every student gets that experience before they enter the job market."},
+      {"name":"Noah", "text":"I'm hesitant about making it mandatory for every major. Not every field has easy access to internships, especially smaller or highly specialized programs in the humanities or basic sciences, so this could unfairly disadvantage students who study in areas with fewer industry partners nearby. A better solution might be to offer strong incentives, funding, or course credit for internships rather than forcing every student into a requirement that some departments genuinely cannot support with enough placements."}
+    ]
+  },
+  {
+    "prof":"Your professor is teaching a class on media studies. Write a post responding to the professor's question.\n\nIn your response, you should do the following:\n• Express and support your opinion.\n• Make a contribution to the discussion in your own words.",
+    "profName":"Dr. Lindqvist",
+    "question":"Some argue that social media has made public discourse more divided. Others say it has simply made existing divisions more visible than before. Which position do you find more convincing?",
+    "replies":[
+      {"name":"Amara", "text":"I think the algorithms that keep showing us content we already agree with are actively deepening the divide, not just revealing something that was already there. When a platform's business model depends on keeping people engaged for as long as possible, it tends to promote the most emotionally charged posts, which are often the most extreme ones. Over time, people on opposite sides end up living in completely different information environments, which makes genuine disagreement much harder to resolve."},
+      {"name":"Kenji", "text":"I'd argue polarization existed long before social media; the internet just gives those existing divisions a louder and more visible platform than newspapers or television ever could. Historically, communities were often deeply divided along religious, regional, or political lines, but people simply had fewer public spaces to express those disagreements. Social media didn't invent conflict, it just made every disagreement instantly visible to millions of strangers, which can make society feel more divided than it actually is."}
+    ]
+  },
+  {
+    "prof":"Your professor is teaching a class on computer science ethics. Write a post responding to the professor's question.\n\nIn your response, you should do the following:\n• Express and support your opinion.\n• Make a contribution to the discussion in your own words.",
+    "profName":"Dr. Paul",
+    "question":"Artificial intelligence has penetrated our daily lives in countless ways. As we prepare to discuss the ethical considerations of AI development, consider this question: should regulations on artificial intelligence be tightened, or would stricter rules slow down beneficial innovation?",
+    "replies":[
+      {"name":"Sarah", "text":"I agree that regulations should be tightened, because the demand for legal safeguards around AI is rising among both experts and everyday users. AI systems can raise serious ethical issues, including biased algorithms, privacy violations, and the potential for misuse in areas like surveillance or misinformation. Clear regulations would help ensure that companies developing these systems are held accountable, and that the technology is deployed in a way that genuinely benefits society rather than just a handful of corporations."},
+      {"name":"Scott", "text":"AI can create enormous benefits, such as better healthcare diagnostics, safer transportation, more efficient manufacturing, and cheaper renewable energy solutions, but overly strict regulations might stifle exactly the kind of innovation that produces these benefits. I think regulations must avoid being too restrictive, because it's difficult to write detailed rules that stay relevant in a field that changes as quickly as AI does. A more flexible, principles-based approach might protect the public without freezing progress in place."}
+    ]
+  }
+]
